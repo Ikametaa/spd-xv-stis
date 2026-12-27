@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pendaftaran — SPD XV Polstat STIS</title>
+  <link rel="stylesheet" href="styleWeb.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="assets/logo SPD.jpeg" alt="Logo Satuan Penegak Disiplin" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">SPD STIS</span>
+          <span class="brand-subtitle">Satuan Penegak Disiplin</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html">Beranda</a>
+        <a href="profilJadwal.html">Profil &amp; Jadwal</a>
+        <a href="index.html#pusat-bantuan">Pusat Bantuan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="sub-hero">
+      <div class="container sub-hero-inner">
+        <div>
+          <span class="badge">Registrasi Casispen</span>
+          <h1>Formulir Pendaftaran SPD XV</h1>
+          <p class="hero-desc">
+            Isi data diri, motivasi, dan deskripsi diri secara lengkap sebelum mengirimkan pendaftaran.
+          </p>
+        </div>
+        <a href="index.html" class="btn-secondary">Kembali ke Beranda</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form
+          id="formPendaftaran"
+          class="info-card form-card"
+          name="pendaftaran-spd"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+        >
+          <input type="hidden" name="form-name" value="pendaftaran-spd" />
+          <p hidden><label>Jangan diisi: <input name="bot-field" /></label></p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Ika Meta Tarisa" required />
+            </div>
+            <div class="field">
+              <label for="noHp">No. HP / WhatsApp</label>
+              <input type="tel" id="noHp" name="noHp" placeholder="Contoh: 08xxxxxxxxxx" required />
+            </div>
+            <div class="field">
+              <label for="kelas">Kelas</label>
+              <input type="text" id="kelas" name="kelas" placeholder="Contoh: 1KS6" required />
+            </div>
+            <div class="field">
+              <label for="asalDaerah">Asal Daerah</label>
+              <input type="text" id="asalDaerah" name="asalDaerah" placeholder="Contoh: Bengkulu Utara, Bengkulu" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="motivasi">Motivasi</label>
+            <textarea id="motivasi" name="motivasi" rows="4" placeholder="Tuliskan alasan dan motivasi kamu mengikuti SPD..." required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="deskripsiDiri">Deskripsi Diri</label>
+            <textarea id="deskripsiDiri" name="deskripsiDiri" rows="4" placeholder="Ceritakan kelebihan, kekurangan, serta karakter dirimu..." required></textarea>
+          </div>
+
+          <div class="page-actions">
+            <button type="submit" class="btn-primary">Kirim Pendaftaran</button>
+          </div>
+
+          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Satuan Penegak Disiplin &bull; Politeknik Statistika STIS</p>
+      <p>Kontak: 08752828272 (Kak Fia) &bull; spdstis@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPD XV — Politeknik Statistika STIS</title>
+  <link rel="stylesheet" href="styleWeb.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="assets/logo SPD.jpeg" alt="Logo Satuan Penegak Disiplin" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">SPD STIS</span>
+          <span class="brand-subtitle">Satuan Penegak Disiplin</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <button type="button" class="nav-btn" data-modal="modal-informasi">Informasi</button>
+        <button type="button" class="nav-btn" data-modal="modal-syarat">Syarat</button>
+        <button type="button" class="nav-btn" data-modal="modal-bantuan">Pusat Bantuan</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Open Recruitment Casispen SPD XV</span>
+          <h1>Satuan Penegak Disiplin<br />Politeknik Statistika STIS</h1>
+          <p class="hero-desc">
+            Wadah pembinaan integritas, ketertiban, dan kesadaran tanggung jawab mahasiswa kedinasan
+            melalui pendekatan edukatif, objektif, dan berlandaskan amanah calon ASN.
+          </p>
+          <div class="hero-actions">
+            <a href="daftar.html" class="btn-primary">Daftar Sekarang</a>
+            <a href="profilJadwal.html" class="btn-secondary">Lihat Profil &amp; Jadwal</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="assets/logo SPD.jpeg" alt="Lambang SPD Satya Dharma Siswa" class="hero-logo" />
+          <p class="hero-caption">Satya Dharma Siswa </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Satuan Penegak Disiplin &bull; Politeknik Statistika STIS</p>
+      <p>Kontak: 08752828272 (Kak Fia) &bull; spdstis@gmail.com</p>
+    </div>
+  </footer>
+
+  <!-- POP-UP INFORMASI -->
+  <div id="modal-informasi" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title-info">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close aria-label="Tutup">&times;</button>
+      <span class="section-tag">Informasi</span>
+      <h2 id="title-info">Contact Person Panitia</h2>
+      <p>Untuk pertanyaan seputar alur seleksi dan berkas, silakan hubungi:</p>
+      <p class="contact-highlight">08752828272 (Kak Fia)</p>
+    </div>
+  </div>
+
+  <!-- POP-UP SYARAT -->
+  <div id="modal-syarat" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title-syarat">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close aria-label="Tutup">&times;</button>
+      <span class="section-tag">Ketentuan</span>
+      <h2 id="title-syarat">Syarat Pendaftaran</h2>
+      <ol class="req-list">
+        <li>Mahasiswa aktif tingkat 1 Politeknik Statistika STIS.</li>
+        <li>Bersedia patuh kepada segala peraturan yang berlaku di Politeknik Statistika STIS.</li>
+        <li>Teguh niat dan konsisten untuk bergabung menjadi anggota SPD Politeknik Statistika STIS.</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- POP-UP PUSAT BANTUAN -->
+  <div id="modal-bantuan" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title-bantuan">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close aria-label="Tutup">&times;</button>
+      <span class="section-tag">Pusat Bantuan</span>
+      <h2 id="title-bantuan">Layanan Pengaduan Website</h2>
+      <p>
+        Layanan pengaduan apabila ada kendala website bisa disampaikan ke
+        <a href="mailto:spdstis@gmail.com" class="mail-link">spdstis@gmail.com</a>.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
